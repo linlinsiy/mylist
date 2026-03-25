@@ -1,0 +1,92 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# IDE
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+*.sdf
+*.suo
+*.user
+*.filters
+*.vcxproj.user
+*.vcxproj.filters
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Secrets
+*.pem
+*.key
+credentials.json
+secrets.json
+
+# Data files (large)
+*.csv
+*.parquet
+*.h5
+*.hdf5
+
+# Models (large)
+*.h5
+*.pkl
+*.pickle
+*.pt
+*.pth
+models/
+checkpoints/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Visual Studio Build outputs
+Debug/
+x64/
+Release/
+ipch/
+*.pdb
+*.ilk
+*.obj
+*.tlog
+*.idb
+*.pch
+*.res
+*.ipch
+
+# Compiled files
+*.exe
+*.dll
+*.lib
+*.exp
